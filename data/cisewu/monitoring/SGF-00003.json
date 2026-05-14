@@ -1,0 +1,10 @@
+{
+	"lat": -7.371552,
+	"lng": 107.499547,
+	"sid": "SGF-00003S",
+	"type": "geophone",
+	"channel": ["SN","WE","V"],
+	"status": "yellow",
+	"last_update": "2026-05-13T15:20:00",
+	"data": "path/to/data"
+}

@@ -1,0 +1,23 @@
+services:
+  smap:
+    image: rosandi/uvbase
+    build:
+      context: .
+
+    hostname: smap
+    container_name: smap
+    ports:
+      - 80:5000
+    #  - 8888:8888
+    environment:
+      - GAPIKEY=gu35tWh4tt0d0
+
+    volumes:
+      - ./:/opt/smap
+#      - homedisk:/home/
+
+    command: 'tail -f'
+    #command: 'runuser -u gadm /opt/smap/runsmap'
+
+#volumes:
+#  homedisk:
